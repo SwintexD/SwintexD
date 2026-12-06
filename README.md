@@ -72,6 +72,13 @@
 </details>
 
 ---
+### 🌍 Open Source Contributions:
+
+| Project | Contribution | Status |
+|---|---|---|
+| [morluto/rea](https://github.com/morluto/rea) | [fix(browser): match the win32 environment snapshot spelling for SystemRoot (#8387)](https://github.com/morluto/rea/pull/8387)<br/><sub>On Windows the browser environment allowlist looked up `SystemRoot`, but the environment snapshot uppercases every name, so the entry never matched. Aligned it with `SYSTEMROOT`, the spelling the Electron allowlist already used.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
+
+---
 ### 💌 Get in Touch
 
 <p align="left">
