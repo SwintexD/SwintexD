@@ -74,8 +74,16 @@
 ---
 ### 🌍 Open Source Contributions:
 
-**[morluto/rea](https://github.com/morluto/rea)** [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github&label=stars&color=f8d866)](https://github.com/morluto/rea/stargazers)<br/>
-<sub>Reverse engineering toolkit: from app behavior down to native binaries.</sub>
+<p align="left">
+  <a href="https://github.com/morluto/rea" target="_blank">
+    <img src="https://img.shields.io/github/stars/morluto/rea?style=for-the-badge&logo=github&label=morluto%2Frea%20stars&color=f8d866&labelColor=231F20" alt="morluto/rea stars"/>
+  </a>
+  <a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3ASwintexD+is%3Amerged" target="_blank">
+    <img src="https://img.shields.io/github/issues-search/morluto/rea?query=is%3Apr%20author%3ASwintexD%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged%20PRs&color=8957e5&labelColor=231F20" alt="merged PRs"/>
+  </a>
+  <br/>
+  <sub>Reverse engineering toolkit: from app behavior down to native binaries.</sub>
+</p>
 
 | Contribution | Status |
 |---|---|
