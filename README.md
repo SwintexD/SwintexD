@@ -90,11 +90,19 @@
 | [fix(artifacts): account Deno standalone bytes outside VFS members (#19731)](https://github.com/morluto/rea/pull/19731)<br/><sub>The Deno standalone reader claimed complete coverage while the npm snapshot and unclaimed bytes in the virtual filesystem region were never exposed. It now reports `unknown` coverage and names the unaccounted bytes, like the ZIP and ASAR readers.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 | [fix(artifacts): account CArchive bytes the PyInstaller TOC does not list (#19732)](https://github.com/morluto/rea/pull/19732)<br/><sub>The PyInstaller reader claimed complete coverage from the table of contents alone, hiding gaps between members. It now reports `unknown` coverage with the byte count, range count and first offset of those gaps.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 | [fix(artifacts): account in-pack bytes the Godot PCK directory does not claim (#19733)](https://github.com/morluto/rea/pull/19733)<br/><sub>The Godot PCK reader claimed complete coverage whenever the directory loaded, hiding gaps and padding no member claims. It now reports `unknown` coverage and a limitation describing those bytes.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
+
+<details>
+  <summary><strong>Show 5 more contributions</strong></summary>
+
+| Contribution | Status |
+|---|---|
 | [fix(cli)!: require decimal slice bounds in --filter-output expressions (#19715)](https://github.com/morluto/rea/pull/19715)<br/><sub>`--filter-output` parsed slice bounds with `Number()`, so `rows[0x10]` selected index 16 and `rows[1e3]` index 1000. Slice bounds now must be plain decimal numbers, matching the CLI's own error text and grammar.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 | [fix(devicetree): disclose bytes beyond the declared totalsize (#19714)](https://github.com/morluto/rea/pull/19714)<br/><sub>The flattened devicetree parser reported complete coverage even when bytes followed the declared `totalsize`. It now reports partial coverage, the trailing byte count and a limitation.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 | [fix(electron): accept forward-slash spellings of the fused framework target (#19717)](https://github.com/morluto/rea/pull/19717)<br/><sub>On Windows, a forward-slash path to the Electron framework binary failed the containment check and was refused as a symlink escape. Both sides of the comparison are now normalized, so either spelling works.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 | [docs: cite the currently pinned client SDK and Playwright versions (#19716)](https://github.com/morluto/rea/pull/19716)<br/><sub>Two docs cited dependency versions that no longer matched `package.json` (client SDK 2.3.1, Playwright 1.58.2). Updated them to the pinned 2.4.0 and 1.65.2.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 | [fix(browser): match the win32 environment snapshot spelling for SystemRoot (#8387)](https://github.com/morluto/rea/pull/8387)<br/><sub>On Windows the browser environment allowlist looked up `SystemRoot`, but the environment snapshot uppercases every name, so the entry never matched. Aligned it with `SYSTEMROOT`, the spelling the Electron allowlist already used.</sub> | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github&logoColor=white) |
+
+</details>
 
 ---
 ### 💌 Get in Touch
